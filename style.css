@@ -1,0 +1,104 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    background: #f1f2ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    color: #5b55d9;
+}
+
+.puzzle {
+    background: #fafaff;
+    padding: 25px 15px;
+    border-radius: 15px;
+}
+
+.puzzle h2 {
+    font-size: 20px;
+    color: #444;
+}
+
+#sequence {
+    color: #6c63ff;
+    margin: 25px 0;
+    letter-spacing: 4px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 17px;
+    text-align: center;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+input:focus {
+    border-color: #6c63ff;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: #6c63ff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5148d9;
+    transform: translateY(-2px);
+}
+
+#message {
+    margin: 15px 0;
+    font-weight: bold;
+    min-height: 22px;
+}
+

@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Puzzle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧠 Brain Puzzle</h1>
+    <p>Challenge your brain with fun puzzles!</p>
+
+    <div class="stats">
+        <h3>Score: <span id="score">0</span></h3>
+        <h3>Time: <span id="timer">60</span>s</h3>
+    </div>
+
+    <div id="game">
+        <p id="progress">Puzzle 1 of 5</p>
+
+        <div class="puzzle">
+            <h2>Find the Missing Number</h2>
+
+            <h1 id="sequence"></h1>
+
+            <input type="number" id="answer"
+                   placeholder="Enter your answer">
+
+            <button id="submitBtn" onclick="checkAnswer()">
+                Submit Answer
+            </button>
+
+            <p id="message"></p>
+
+            <button onclick="newPuzzle()">
+                Next Puzzle →
+            </button>
+        </div>
+    </div>
+
+    <div id="result" style="display:none;">
+        <h2>🎉 Game Completed!</h2>
+        <h1 id="finalScore">0</h1>
+        <p>Great job! Keep training your brain.</p>
+        <button onclick="restartGame()">Play Again</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
